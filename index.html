@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery Home - Assignment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">ArtSpace</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="py-5 bg-light text-center">
+      <div class="container" data-aos="fade-up">
+        <h1 class="display-5">Welcome to ArtSpace</h1>
+        <p class="lead">A small curated collection of artworks. Browse, discover, and enjoy.</p>
+        <a class="btn btn-primary btn-lg" href="gallery.html">Visit Gallery</a>
+      </div>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Featured Pieces</h2>
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="zoom-in">
+            <div class="card shadow-sm hover-lift">
+              <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?w=1200&q=80" class="card-img-top" alt="Art 1">
+              <div class="card-body">
+                <h5 class="card-title">Morning Glow</h5>
+                <p class="card-text">by Elena Rossi</p>
+                <a href="art1.html" class="stretched-link">View details</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card shadow-sm hover-lift">
+              <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=1200&q=80" class="card-img-top" alt="Art 2">
+              <div class="card-body">
+                <h5 class="card-title">Abstract Blue</h5>
+                <p class="card-text">by Marcus Lee</p>
+                <a href="art2.html" class="stretched-link">View details</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card shadow-sm hover-lift">
+              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&q=80" class="card-img-top" alt="Art 3">
+              <div class="card-body">
+                <h5 class="card-title">Silent Hills</h5>
+                <p class="card-text">by Aisha Khan</p>
+                <a href="art3.html" class="stretched-link">View details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-4 bg-dark text-white">
+      <div class="container text-center">
+        <small>© 2025 ArtSpace • Assignment</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({duration:700});
+    </script>
+  </body>
+</html>
